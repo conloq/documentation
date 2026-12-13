@@ -10,7 +10,7 @@ Projeto Integrador: Desenvolvimento de Software Multiplataforma, FATEC Registro 
 
 O Mash propõe uma plataforma para apoiar pequenos produtores de cerveja artesanal no acompanhamento da mosturação, no teste de iodo e na rastreabilidade das análises. O que entra em cada semestre é decidido na [decisão de recorte](#decisões-técnicas-relevantes) e no roteiro [`conloq/documentation#56`](https://github.com/conloq/documentation/issues/56).
 
-> **Status (15/10/2026):** Sprint 5 em andamento (16 a 30/10), com o código congelando em 30/10. Depósito do PI em 03/11 (Encerramento do PI: DSM), com o pitch e o banner. Bancas em 16–27/11. O banner é exposto na HubTec, em 12 e 13/11/2026; a FTX de 2026 foi em maio.
+> **Status:** a Sprint atual, as datas e a situação de cada entrega estão no roteiro [`conloq/documentation#56`](https://github.com/conloq/documentation/issues/56) e no board (Project "Mash" da org `conloq`). Este arquivo não copia esses dados.
 
 ## Papéis ágeis (GAPS)
 
