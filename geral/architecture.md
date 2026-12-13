@@ -55,7 +55,7 @@ flowchart LR
 - **Implementation**: repository code/configuration at the exact target SHA.
 - **API**: Back-End route/controller/service implementation and `config/swagger.json`; compare frontend consumers. Swagger is a contract artifact, not proof that a route is mounted or works.
 - **Schema**: executable Back-End migrations. `database` artifacts are documentation/reference.
-- **Intent and durable decisions**: relevant section of `conloq/mash#66`, plus canonical technical documentation. An Issue cannot prove implementation.
+- **Intent and durable decisions**: relevant section of the roadmap `conloq/documentation#56` (formerly `conloq/mash#66`), plus canonical technical documentation. An Issue cannot prove implementation.
 - **Operational state**: Project #2, Issues, PRs, branches, checks, protections, and rulesets queried live.
 - **Landing content**: evidence of product presentation/vision only.
 

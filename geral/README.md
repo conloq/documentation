@@ -47,7 +47,7 @@ O [Mapa de Empatia hipotético e o template da disciplina](../ihc/README.md) est
 
 ## SWOT
 
-Na issue conloq/mash#52 (Canvas completo e SWOT), filha do épico #37, na Sprint 5.
+Na issue conloq/mash#52 (Canvas completo e SWOT, fechada).
 
 ## Roteiro de Execução
 

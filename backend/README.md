@@ -101,4 +101,4 @@ O status de cada issue fica no [Project Mash](https://github.com/orgs/conloq/pro
 - O Back-End tem scripts de verificação em `scripts/`; o `npm test` continua sendo placeholder. Não declarar ausência total de verificações nem aprovação automática de todos os cenários.
 - Cloudinary real e regras ainda pendentes de perfil ficam nas evidências e na #70; não foram exercitados nesta conferência de banco.
 - O legado mantém suas próprias limitações; não usar seus modelos, SQL ou instruções de sync para inicializar a API.
-- Fluxo de integração e permissões seguem a decisão vigente da [#66](https://github.com/conloq/mash/issues/66), sem copiar configurações antigas de proteção de branch.
+- Fluxo de integração: [`conloq/.github/FLUXO.md`](https://github.com/conloq/.github/blob/main/FLUXO.md); decisões no roteiro [`conloq/documentation#56`](https://github.com/conloq/documentation/issues/56) (antigo `conloq/mash#66`). Não copiar configurações de proteção de branch para cá.

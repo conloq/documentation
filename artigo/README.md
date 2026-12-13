@@ -17,7 +17,7 @@ O artigo científico é gerido fora dos repositórios de código. O PDF atual es
 | `artigo_main.pdf` | Artigo científico completo (9 páginas, PDF de 23/10, com a Figura 1) |
 | `artefatos_projeto.pdf` | Artefatos do Projeto de Software (14 páginas: UML, MER, Canvas, Infraestrutura, UX/UI) |
 
-O recorte do semestre está centralizado em [geral/README.md](../geral/README.md) e na [#66](https://github.com/conloq/mash/issues/66). A [#56](https://github.com/conloq/mash/issues/56) foi encerrada com o PDF de 23/10.
+O recorte do semestre está centralizado em [geral/README.md](../geral/README.md) e no roteiro [`conloq/documentation#56`](https://github.com/conloq/documentation/issues/56) (antigo `conloq/mash#66`). A [#56](https://github.com/conloq/mash/issues/56) foi encerrada com o PDF de 23/10.
 
 ## Artigo científico
 
