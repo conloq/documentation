@@ -42,10 +42,10 @@ flowchart LR
 | Surface | Technical state | Evidence boundary |
 |---|---|---|
 | Iodine-test UI/demo | `SIMULATED` in frontend | Frontend `controllers/pageController.js` / iodine demo view and `conloq/mash#9`; inspect the current `main` |
-| Real image upload and storage for iodine | `PLANNED` | `conloq/mash#33` and #66; not established by product-presentation copy |
-| OpenCV/image analysis | `PLANNED` | `conloq/mash#34` and #66 |
-| Real iodine analysis query/history | `PLANNED` | `conloq/mash#1`, #3, #11, #33, #66 |
-| Lots API/workflow | `NOT_IMPLEMENTED` in the inspected API SHA; `PLANNED` in roadmap | `Back-End/app.js` mounts user, recipe, Swagger, and temperature routers, not a lots router; `conloq/mash#31`, #66 record intent |
+| Real image upload and storage for iodine | `PLANNED` | `conloq/mash#33` and `conloq/mash#66`; not established by product-presentation copy |
+| OpenCV/image analysis | `PLANNED` | `conloq/mash#34` and `conloq/mash#66` |
+| Real iodine analysis query/history | `PLANNED` | `conloq/mash#1`, #3, #11, #33 and `conloq/mash#66` |
+| Lots API/workflow | `NOT_IMPLEMENTED` in the inspected API SHA; `PLANNED` in roadmap | `Back-End/app.js` mounts user, recipe, Swagger, and temperature routers, not a lots router; `conloq/mash#31` and `conloq/mash#66` record intent |
 | Temperature ramps | `IMPLEMENTED` in the current API/frontend scope; verify exact behavior on the current `main` | `Back-End/app.js`, `Back-End/routes/temperatureRoutes.js`, `frontend/controllers/pageController.js`; see `conloq/mash#66` for scope |
 
 “Planned” records durable project intent, not a promise that the feature is implemented. For a task-specific classification, inspect both the code and live issue/PR state. If they disagree, report `DIVERGENT` and stop before relying on either.
@@ -55,7 +55,7 @@ flowchart LR
 - **Implementation**: repository code/configuration at the exact target SHA.
 - **API**: Back-End route/controller/service implementation and `config/swagger.json`; compare frontend consumers. Swagger is a contract artifact, not proof that a route is mounted or works.
 - **Schema**: executable Back-End migrations. `database` artifacts are documentation/reference.
-- **Intent and durable decisions**: relevant section of `conloq/mash#66`, plus canonical technical documentation. An Issue cannot prove implementation.
+- **Intent and durable decisions**: relevant section of the roadmap `conloq/documentation#56` (formerly `conloq/mash#66`), plus canonical technical documentation. An Issue cannot prove implementation.
 - **Operational state**: Project #2, Issues, PRs, branches, checks, protections, and rulesets queried live.
 - **Landing content**: evidence of product presentation/vision only.
 
@@ -79,7 +79,7 @@ No package import, Docker image dependency, or direct runtime edge is asserted b
 
 ## Integration policy boundary
 
-Team policy: work on a branch and use a Pull Request; required human approvals are zero. Enforcement is not static documentation: check branch protection/rulesets, required checks, conversation resolution, and actor permissions live for the target repository and branch. Never state that a PR is mergeable from this document alone.
+Team policy: work on a branch and use a Pull Request; every PR in the Mash repos needs 1 approval from another person, never the author ([`FLUXO.md`](https://github.com/conloq/.github/blob/main/FLUXO.md)), even where branch protection does not enforce it yet. Enforcement is not static documentation: check branch protection/rulesets, required checks, conversation resolution, and actor permissions live for the target repository and branch. Never state that a PR is mergeable from this document alone.
 
 ## Verification evidence
 
