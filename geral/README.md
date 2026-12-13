@@ -8,7 +8,7 @@ Documentação geral do projeto Mash: decisões, requisitos e artefatos transver
 
 Projeto Integrador: Desenvolvimento de Software Multiplataforma, FATEC Registro (2026).
 
-O Mash propõe uma plataforma para apoiar pequenos produtores de cerveja artesanal no acompanhamento da mosturação, no teste de iodo e na rastreabilidade das análises. O que entra em cada semestre é decidido na [decisão de recorte](#decisões-técnicas-relevantes) e na [#66](https://github.com/conloq/mash/issues/66).
+O Mash propõe uma plataforma para apoiar pequenos produtores de cerveja artesanal no acompanhamento da mosturação, no teste de iodo e na rastreabilidade das análises. O que entra em cada semestre é decidido na [decisão de recorte](#decisões-técnicas-relevantes) e no roteiro [`conloq/documentation#56`](https://github.com/conloq/documentation/issues/56).
 
 > **Status (15/10/2026):** Sprint 5 em andamento (16 a 30/10), com o código congelando em 30/10. Depósito do PI em 03/11 (Encerramento do PI: DSM), com o pitch e o banner. Bancas em 16–27/11. O banner é exposto na HubTec, em 12 e 13/11/2026; a FTX de 2026 foi em maio.
 
@@ -51,74 +51,13 @@ Na issue conloq/mash#52 (Canvas completo e SWOT), filha do épico #37, na Sprint
 
 ## Roteiro de Execução
 
-> **Issue central (fonte de verdade):** [conloq/mash#66](https://github.com/conloq/mash/issues/66): 🗺️ Roteiro de Execução
-
-Este resumo incorpora as decisões vigentes da #66; **em caso de divergência, vale a #66**. Ordem, responsáveis e pontos de cada issue estão lá e no Project Mash.
-
-### Sprints do semestre
-
-| Sprint | Período | Situação |
-|---|---|---|
-| Sprint 1 a 3 | 10/08 – 01/10 | Encerradas; pontos concluídos: 11, 9 e 2 |
-| Sprint 4 | 01/10 – 15/10 | Encerrada; resultados e replanejamento no roteiro #66 |
-| **Sprint 5** | **16/10 – 30/10** | Escopo planejado: conta, receitas, rampas, lotes e simulação do teste de iodo no frontend. Código observado: conta, receitas e criação/listagem de rampas; lotes ainda planejados. Validação do deploy separada (#68 e #69); código congela em 30/10 |
-| Sprint 6 | 31/10 – 03/11 | Estabilização e **depósito do PI em 03/11** (Encerramento do PI: DSM), com pitch, banner e documento de artefatos |
-| Depois do depósito | 04/11 – 27/11 | 04–16/11: período de correção · 16–27/11: bancas |
-
-### Épicos do depósito (fatias verticais, desde 14/10/2026)
-
-Cada épico entrega uma funcionalidade inteira, da API à tela (aula 09 de GAPS).
-
-| Épico | O que entrega |
-|---|---|
-| [#83: Conta e segurança](https://github.com/conloq/mash/issues/83) | Cadastro, login e autorização por dono do recurso |
-| [#80: Receitas e rampas](https://github.com/conloq/mash/issues/80) | Receitas e rampas de temperatura, na API e na tela |
-| [#81: Lotes](https://github.com/conloq/mash/issues/81) | Lotes vinculados à receita, na API e no wizard |
-| [#82: Teste de iodo](https://github.com/conloq/mash/issues/82) | Simulação do teste de iodo no frontend |
-| [#30: Base da API](https://github.com/conloq/mash/issues/30) | Padrões, schema por migrations e evidências (#41) |
-| [#12: Interface](https://github.com/conloq/mash/issues/12) | Design das telas e navegação sem botões quebrados |
-| [#61: Deploy](https://github.com/conloq/mash/issues/61) | API, MySQL e frontend publicados |
-| [#37: Artefatos do PI](https://github.com/conloq/mash/issues/37) | UML, MER, infraestrutura, Canvas, SWOT e documento em LaTeX |
-| [#56: Artigo](https://github.com/conloq/mash/issues/56) | Metodologia com o que é entregue e o que é planejado |
-| [#57: Pitch e banner](https://github.com/conloq/mash/issues/57) | Pitch de 1 a 2 minutos com legendas e banner da HubTec |
-| [#84: Entrega e apresentação](https://github.com/conloq/mash/issues/84) | Depósito pelo Teams, pesquisa de usuário de IHC e ensaios |
-
-### Próximo semestre (Won't nesta entrega)
-
-Também ficam fora do depósito o upload, o armazenamento, a consulta e o histórico reais de iodo (#1, #3, #11 e #33). Permanecem como planejamento: [#34](https://github.com/conloq/mash/issues/34) análise do teste de iodo com OpenCV (com #42–#44 e #65), [#36](https://github.com/conloq/mash/issues/36) temperatura por dispositivo e alertas (#45–#49 e #8) e [#85](https://github.com/conloq/mash/issues/85) rastreabilidade avançada (#2, #59 e #64).
-
-### Pitch, banner e apresentação
-
-- **Pitch** (#25 a #28): artefato do depósito, de 1 a 2 minutos, com legendas em português e inglês. Mostra o fluxo real e a cena do teste de iodo na simulação do frontend.
-- **Banner** (#29): pronto para o depósito de 03/11 e exposto na HubTec em 12 e 13/11/2026.
-- **Banca** (#62): 10 a 11 minutos, começando com dados já cadastrados; demonstração ao vivo com vídeo gravado como reserva.
-
-### Regras de ouro antes de puxar uma issue
-
-1. Ela está na sprint atual? (consulte o [roteiro](https://github.com/conloq/mash/issues/66))
-2. Tem assignee atribuído?
-3. Não está bloqueada por outra issue?
-
-Se qualquer resposta for **"não"**, consulte o PO antes de iniciar.
+Sprints, épicos, decisões vigentes e o DoD do projeto estão no roteiro [`conloq/documentation#56`](https://github.com/conloq/documentation/issues/56), a fonte de verdade (antigo `conloq/mash#66`). Status, Sprint e responsável de cada issue estão no board (Project "Mash" da org `conloq`). Este arquivo não copia esses dados.
 
 ## Regras de trabalho
 
-### Status das tarefas (Project Mash)
+### Fluxo da issue ao Done
 
-- **Backlog:** tarefa identificada, mas não priorizada
-- **Ready:** tarefa definida, com responsável e informações suficientes
-- **In Progress:** tarefa em execução
-- **In Review:** tarefa concluída, aguardando revisão
-- **Test:** revisada, em validação
-- **Done:** implementada, revisada, testada, aceita e documentada
-
-### Critérios para mover para Done
-
-1. Foi implementada
-2. Foi revisada
-3. Foi testada
-4. Está funcionando conforme o escopo
-5. A documentação foi atualizada
+O fluxo está em [`conloq/.github/FLUXO.md`](https://github.com/conloq/.github/blob/main/FLUXO.md) e, para quem implementa, em [`EXECUCAO-AGENTE.md`](https://github.com/conloq/.github/blob/main/EXECUCAO-AGENTE.md). O DoD de todo PR está na seção "DoD do projeto (todo PR)" da [#56](https://github.com/conloq/documentation/issues/56).
 
 ### Prioridades (MoSCoW, aulas 03 e 09 de GAPS)
 
@@ -167,13 +106,13 @@ Tipos: `feat`, `fix`, `refactor`, `test`, `docs`, `style`, `chore`, `build`, `ci
 - Relacionar à issue quando aplicável
 - Evitar misturar frentes diferentes
 - Revisar e testar antes de commit
-- **Nunca commitar direto na `main`**: branch `<tipo>/<número da issue>-<descrição-curta>` + Pull Request. Revisão por pares é recomendada, mas aprovação humana obrigatória não é exigida.
-- **Modelo de Pull Request:** todo PR novo já abre com o modelo da organização, que fica em [`conloq/.github`](https://github.com/conloq/.github#modelo-de-pull-request). São cinco seções, as da aula 08 de GAPS: tipo de alteração, issue relacionada (`Closes conloq/mash#N`), descrição, checklist de DoD e evidências de teste. Marque só o que foi feito e anexe a evidência (JSON no backend, captura de tela no frontend).
+- **Nunca commitar direto na `main`**: branch `<tipo>/<número da issue>-<descrição-curta>` + Pull Request. No Back-End e no frontend, o merge exige CI verde e 1 aprovação de outra pessoa do time (ver [FLUXO.md](https://github.com/conloq/.github/blob/main/FLUXO.md)).
+- **Modelo de Pull Request:** todo PR novo já abre com o modelo da organização, que fica em [`conloq/.github`](https://github.com/conloq/.github#modelo-de-pull-request). Ele traz a issue relacionada (`Closes #N` para issue do mesmo repo; `Closes conloq/<repo>#N` para outro repo), o que mudou, os critérios com evidência, as docs, os checks rodados e o DoD. Marque só o que foi feito e anexe a evidência (JSON no backend, captura de tela no frontend).
 - **Automação de revisão/segurança:** CodeRabbit pode comentar e CodeQL pode reportar alertas. Eles não substituem a política de integração; confira no GitHub ao vivo quais checks, resolução de conversas, proteções e rulesets realmente se aplicam. `CODEOWNERS` pode indicar responsáveis, mas só exige revisão quando a proteção vigente assim determinar.
 
 ## Decisões técnicas relevantes
 
-Espelho da seção "Decisões vigentes" da [#66](https://github.com/conloq/mash/issues/66), atualizada em 21/10/2026; em caso de divergência, vale a #66.
+Espelho parcial da seção "Decisões vigentes" do roteiro [`conloq/documentation#56`](https://github.com/conloq/documentation/issues/56) (antigo `conloq/mash#66`), copiado em 21/10/2026; em caso de divergência, vale a #56. Os números `#N` da tabela são do `conloq/mash`.
 
 | Decisão | Situação | Issue |
 |---|---|---|
