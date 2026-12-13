@@ -79,7 +79,7 @@ No package import, Docker image dependency, or direct runtime edge is asserted b
 
 ## Integration policy boundary
 
-Team policy: work on a branch and use a Pull Request; every PR in the Mash repos needs 1 approval from another person, never the author ([`FLUXO.md`](https://github.com/conloq/.github/blob/main/FLUXO.md)), even where branch protection does not enforce it yet. Enforcement is not static documentation: check branch protection/rulesets, required checks, conversation resolution, and actor permissions live for the target repository and branch. Never state that a PR is mergeable from this document alone.
+Team policy: work on a branch and use a Pull Request; no PR in the Mash repos requires an approval since 13/12/2026; a PR plus green required CI is enough, and review by another person is optional ([`FLUXO.md`](https://github.com/conloq/.github/blob/main/FLUXO.md)). Enforcement is not static documentation: check branch protection/rulesets, required checks, conversation resolution, and actor permissions live for the target repository and branch. Never state that a PR is mergeable from this document alone.
 
 ## Verification evidence
 
