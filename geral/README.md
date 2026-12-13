@@ -106,7 +106,7 @@ Tipos: `feat`, `fix`, `refactor`, `test`, `docs`, `style`, `chore`, `build`, `ci
 - Relacionar à issue quando aplicável
 - Evitar misturar frentes diferentes
 - Revisar e testar antes de commit
-- **Nunca commitar direto na `main`**: branch `<tipo>/<número da issue>-<descrição-curta>` + Pull Request. No Back-End e no frontend, o merge exige CI verde e 1 aprovação de outra pessoa do time (ver [FLUXO.md](https://github.com/conloq/.github/blob/main/FLUXO.md)).
+- **Nunca commitar direto na `main`**: branch `<tipo>/<número da issue>-<descrição-curta>` + Pull Request. Em todos os repos do Mash, o merge exige 1 aprovação de outra pessoa do time, nunca o autor, e o CI verde onde houver (ver [FLUXO.md](https://github.com/conloq/.github/blob/main/FLUXO.md)).
 - **Modelo de Pull Request:** todo PR novo já abre com o modelo da organização, que fica em [`conloq/.github`](https://github.com/conloq/.github#modelo-de-pull-request). Ele traz a issue relacionada (`Closes #N` para issue do mesmo repo; `Closes conloq/<repo>#N` para outro repo), o que mudou, os critérios com evidência, as docs, os checks rodados e o DoD. Marque só o que foi feito e anexe a evidência (JSON no backend, captura de tela no frontend).
 - **Automação de revisão/segurança:** CodeRabbit pode comentar e CodeQL pode reportar alertas. Eles não substituem a política de integração; confira no GitHub ao vivo quais checks, resolução de conversas, proteções e rulesets realmente se aplicam. `CODEOWNERS` pode indicar responsáveis, mas só exige revisão quando a proteção vigente assim determinar.
 
