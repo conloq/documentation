@@ -80,7 +80,7 @@ Resultados conceituais:
 
 ## `CHANGE_ID`
 
-Use Issue GitHub existente que realmente cobre a mudança, preferencialmente a Issue principal/parent. Formato legível: `conloq/mash#123`. Não use uma Issue de roadmap como Issue de implementação se ela não autorizar/cobrir o trabalho, e não crie sistema próprio de IDs.
+Use Issue GitHub existente que realmente cobre a mudança, preferencialmente a Issue principal/parent. Formato legível: `conloq/<repo>#123`, no repo onde a mudança acontece (mapa no [`conloq/.github/FLUXO.md`](https://github.com/conloq/.github/blob/main/FLUXO.md)); `conloq/mash` é legado e não recebe issue nova. Não use uma Issue de roadmap como Issue de implementação se ela não autorizar/cobrir o trabalho, e não crie sistema próprio de IDs.
 
 ## Portabilidade
 
