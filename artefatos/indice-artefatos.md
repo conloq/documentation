@@ -1,6 +1,6 @@
 # Índice de artefatos do Projeto de Software
 
-Estado conferido em 31/10/2026; linha do pitch atualizada em 03/11/2026. A situação de cada entrega aponta para sua issue, que continua sendo a fonte do status e do escopo. Os arquivos originais ficam em seus repositórios e áreas de origem; este índice não os duplica.
+Estado conferido em 31/10/2026; linha do pitch atualizada em 22/12/2026. A situação de cada entrega aponta para sua issue, que continua sendo a fonte do status e do escopo. Os arquivos originais ficam em seus repositórios e áreas de origem; este índice não os duplica.
 
 | Artefato | Arquivo | Versão (data) | Responsável | Issue | Situação |
 |---|---|---|---|---|---|
@@ -10,7 +10,7 @@ Estado conferido em 31/10/2026; linha do pitch atualizada em 03/11/2026. A situa
 | Infraestrutura de rede e implantação | [infraestrutura/README.md](../infraestrutura/README.md); topologia e endereços descritos como proposta, com o ambiente local e o publicado na seção Ambiente do depósito | 28/10/2026; Pull Request da [#51](https://github.com/conloq/mash/issues/51) | Jocieli | [#51](https://github.com/conloq/mash/issues/51) | em revisão |
 | UI de alta fidelidade no Figma | 12 capturas exportadas do Figma em [artefatos/imgs/figma/](imgs/figma/); Painel e Configurações saíram porque essas telas foram removidas do frontend em 30/10 | 31/10/2026; PR #34 mesclada | Kevin | [#75](https://github.com/conloq/mash/issues/75), [#78](https://github.com/conloq/mash/issues/78) | entregue |
 | Interfaces do website no ambiente publicado | 6 capturas do site da equipe em [artefatos/imgs/website/](imgs/website/) | 29/10/2026; PR #35 mesclada | Haimon | [#79](https://github.com/conloq/mash/issues/79) | entregue |
-| Pitch de 1 a 2 minutos, com legendas em português e inglês | [Vídeo no YouTube](https://youtu.be/IGjw0QJgpII), link também registrado na [#25](https://github.com/conloq/mash/issues/25) | 03/11/2026 | Kevin | [#25](https://github.com/conloq/mash/issues/25), [#26](https://github.com/conloq/mash/issues/26), [#27](https://github.com/conloq/mash/issues/27) | entregue |
+| Pitch de 1 a 2 minutos, com legendas em português e inglês | [Vídeo no YouTube](https://youtu.be/4jTvFUkc8AM), o mesmo dos [slides da banca](../apresentacao/apresentacao.pdf); a [#25](https://github.com/conloq/mash/issues/25) e a seção Pitch do documento de artefatos citam [outra versão](https://youtu.be/IGjw0QJgpII) | 03/11/2026 | Kevin | [#25](https://github.com/conloq/mash/issues/25), [#26](https://github.com/conloq/mash/issues/26), [#27](https://github.com/conloq/mash/issues/27) | entregue |
 | Artigo científico | [artigo/artigo_main.pdf](../artigo/artigo_main.pdf) | 23/10/2026; publicado. #56 encerrada com exceções aceitas no comentário de fechamento | Haimon e Jocieli | [#56](https://github.com/conloq/mash/issues/56) | entregue |
 | Documento consolidado dos artefatos do projeto | [artefatos/artefatos.pdf](artefatos.pdf), gerado do LaTeX desta pasta; [artigo/artefatos_projeto.pdf](../artigo/artefatos_projeto.pdf) é a cópia antiga de 14/09 | 31/10/2026; Canvas, SWOT, UX/UI, website, UML, MER, infraestrutura, DevOps e referências | Jocieli e Haimon | [#79](https://github.com/conloq/mash/issues/79) | em revisão |
 
