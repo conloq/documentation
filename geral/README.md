@@ -84,11 +84,15 @@ Feature, Bug, Improvement, Research, Documentation, Design, Test
 
 ## Ferramentas de IA por área
 
+Recomendação da equipe, não obrigação (31/12/2026). Como instalar e configurar: [guia de instalação](https://github.com/conloq/ai-stack/blob/main/GUIA-INSTALACAO.md). Lista completa e alternativas: [`conloq/ai-stack`](https://github.com/conloq/ai-stack#readme).
+
 | Área | Ferramenta | Uso |
 |---|---|---|
-| Artigo | Prism | Escrita científica, revisão, LaTeX, busca de literatura |
-| Design/Frontend | Open Design | Ideias de interface, componentes, responsividade |
-| Backend | OpenCode | APIs, CRUDs, banco, debug, testes, Flask/OpenCV |
+| Artigo | Oleafly | Escrita em LaTeX, compilação e envio ao GitHub, com IA opcional |
+| Design/Frontend | Orca | Anotar a tela e pedir o ajuste à IA, componentes, responsividade |
+| Backend | Orca | APIs, banco, debug e testes |
+
+O Orca usa a IA da conta de cada pessoa: Claude Code, Codex ou Copilot CLI.
 
 ## Convenção de commits
 

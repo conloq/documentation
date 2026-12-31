@@ -10,6 +10,8 @@ Jocieli Pontes Domingues da Silva
 
 O artigo científico é gerido fora dos repositórios de código. O PDF atual está disponível como artefato do projeto.
 
+Ferramenta recomendada para escrever: Oleafly. Instalação e envio ao GitHub no [guia de instalação](https://github.com/conloq/ai-stack/blob/main/GUIA-INSTALACAO.md#5-oleafly-para-o-artigo).
+
 ## Arquivos
 
 | Arquivo | Descrição |
